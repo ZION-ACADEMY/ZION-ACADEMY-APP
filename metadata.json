@@ -1,0 +1,6 @@
+{
+  "name": "Zion Academy",
+  "description": "Zion Academy MCBS Mission School management system with multi-year fees, year-attached payment history, graduate tracking, and downloadable HTML web app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
